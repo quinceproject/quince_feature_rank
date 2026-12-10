@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesQuincefeaturerankAdmin" source-language="en-US" target-language="lt-LT" datatype="plaintext">
+    <body>
+      <trans-unit id="bbdff8b46fae1ba9811a82f31bf169ff">
+        <source>%count% different</source>
+        <target>Skirtingų: %count%</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="04b35a8f6f0ec2b3ca5c77ab5b6560bd">
+        <source>%n%. place</source>
+        <target>%n% vieta</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c0e497b7c8761a8da6a6c81357f3d862">
+        <source>A changed product marks its categories for recomputing, and the ranking is worked out again the first time someone opens a product from such a category. Leave this off while you are importing: the ranking then waits for you to press the button.</source>
+        <target>Pakeista prekė pažymi savo kategorijas perskaičiavimui, o reitingas apskaičiuojamas iš naujo, kai kas nors pirmą kartą atidaro prekę iš tokios kategorijos. Importuodami palikite tai išjungtą: tada reitingas laukia, kol paspausite mygtuką.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="cd29482f255b07406a4cabd6bf1ad9ad">
+        <source>A feature filled in for fewer products than this is left out. On the rest of the cards it would be an empty row. Lower it while you are still filling the catalogue in.</source>
+        <target>Savybė, užpildyta mažesniam prekių skaičiui nei šis, praleidžiama. Kitose kortelėse ji būtų tuščia eilutė. Sumažinkite šią reikšmę, kol dar pildote katalogą.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4dfad3632a3ce48cd5d243bb0eb96a05">
+        <source>A feature that has the same value for every product in the category says nothing about this one. Turn this off if your shop wants it on the card anyway.</source>
+        <target>Savybė, kurios reikšmė visoms kategorijos prekėms vienoda, apie šią prekę nieko nepasako. Išjunkite tai, jei Jūsų parduotuvė vis tiek nori ją rodyti kortelėje.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d6061babd2c128c22bbe0b26d26d5d7b">
+        <source>After catalogue changes</source>
+        <target>Po katalogo pakeitimų</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="39e61ac00229d6b518782f09b5ffc2f9">
+        <source>Always show</source>
+        <target>Visada rodyti</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b9431a07f95b167ff068ea6ae2b90129">
+        <source>Always shown</source>
+        <target>Visada rodoma</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="131833e62a3a9cc4da6f5529d64d2c75">
+        <source>Category to inspect</source>
+        <target>Tikrinama kategorija</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="21021ea0e52be8e9c599f4dff41e5be0">
+        <source>Feature</source>
+        <target>Savybė</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b238f1e4afdb34cfe98331d6dd167bd4">
+        <source>Feature ranking</source>
+        <target>Savybių reitingas</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="833cf2e8a924a9af40c55fc8302bbe64">
+        <source>Features with one value</source>
+        <target>Savybės su viena reikšme</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dd5118aae6958fc5cfaf47b7e5097eef">
+        <source>Filled in for at least (%)</source>
+        <target>Užpildyta ne mažiau kaip (%)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d1100485f5707c6a8603256880ea36a1">
+        <source>Last computed: %when%.</source>
+        <target>Paskutinį kartą apskaičiuota: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="71b0b20effb2fb435f9c7afefebe1921">
+        <source>Leave out</source>
+        <target>Praleisti</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="92b0dcd4e36b6b37ee300f231c812418">
+        <source>Leave them out</source>
+        <target>Jas praleisti</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fc1b6112892396116bdadabf3380288d">
+        <source>Left out</source>
+        <target>Praleista</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="715f88aec497555f97bacebbabba10f2">
+        <source>No features would be shown for this product.</source>
+        <target>Šiai prekei nebūtų rodoma jokių savybių.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="046f2a265111811b0f471757f92a117f">
+        <source>No products with features in this category.</source>
+        <target>Šioje kategorijoje nėra prekių su savybėmis.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="02122957e69d777590183b815bd955fb">
+        <source>Nothing computed yet. Use "Recompute all categories".</source>
+        <target>Dar niekas neapskaičiuota. Naudokite „Perskaičiuoti visas kategorijas“.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="832716f8b7047d7de4f6c4f4735a704d">
+        <source>On the product page</source>
+        <target>Prekės puslapyje</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9291c9d717163340aa1f3dacce329ba7">
+        <source>Picks the product features worth showing on the product page, based on how they are spread across the category being browsed.</source>
+        <target>Atrenka prekės savybes, kurias verta rodyti prekės puslapyje, pagal tai, kaip jos pasiskirsčiusios naršomoje kategorijoje.</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="068f80c7519d0528fb08e82137a72131">
+        <source>Products</source>
+        <target>Prekės</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1cddcaa2e5ab2544da9adf4694de76ee">
+        <source>Quince Feature Rank</source>
+        <target>Quince Feature Rank</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="df3fe393f216aa9bcdc3235947a6f1d9">
+        <source>Ranking recomputed for %count% categories.</source>
+        <target>Reitingas perskaičiuotas kategorijoms: %count%.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="642d793a926df76dbb38d0f7d0df2d37">
+        <source>Recompute all categories</source>
+        <target>Perskaičiuoti visas kategorijas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3e97cd1759a34efb91042c6293432a64">
+        <source>Recompute on its own</source>
+        <target>Perskaičiuoti automatiškai</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Išsaugoti</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bcbdf90f3da76214e7e828fb2d93efd2">
+        <source>Saved. Conditions changed, so the ranking was recomputed for %count% categories.</source>
+        <target>Išsaugota. Sąlygos pasikeitė, todėl reitingas perskaičiuotas kategorijoms: %count%.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="3428965006dfce0aa756315892a26c55">
+        <source>Saved. Ranking recomputed for this category.</source>
+        <target>Išsaugota. Šios kategorijos reitingas perskaičiuotas.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="fc6e6dad82ea2c91231422f41b1c70a2">
+        <source>Saves the conditions and the decisions from the table, then refreshes the ranking of the category you are looking at.</source>
+        <target>Išsaugo sąlygas ir sprendimus iš lentelės, tada atnaujina peržiūrimos kategorijos reitingą.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bd74c89270554697c647736b3382024d">
+        <source>This is what a customer sees</source>
+        <target>Tai mato klientas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="76a6ab12f9fb444fb6a5fe1696f78bee">
+        <source>Two conditions checked in every category. Changing them recomputes the ranking for the whole shop.</source>
+        <target>Dvi sąlygos, tikrinamos kiekvienoje kategorijoje. Jas pakeitus, reitingas perskaičiuojamas visai parduotuvei.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c8b9b5d5c407ed636f9879f89ecabecc">
+        <source>Under the short description the product page shows a few features. Here you see which ones the shop picked for a category, and why it skipped the rest.</source>
+        <target>Po trumpuoju aprašymu prekės puslapyje rodomos kelios savybės. Čia matote, kurias parduotuvė parinko kategorijai ir kodėl praleido kitas.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eabcc4b77145a4a58a6a13c1a4330e37">
+        <source>Uninstalling removes the computed ranking. Key features will fall back to catalogue order.</source>
+        <target>Pašalinus modulį ištrinamas apskaičiuotas reitingas. Pagrindinės savybės bus rodomos katalogo tvarka.</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="cc85642f35c7cdffadd129a48dd40ab0">
+        <source>Values in this category</source>
+        <target>Reikšmės šioje kategorijoje</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="781d1551e9f4a28a02261ad68d675188">
+        <source>What is in the category</source>
+        <target>Kas yra kategorijoje</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eda3cb52f5a3333038cdc36f2fe63add">
+        <source>When a feature makes the list</source>
+        <target>Kada savybė patenka į sąrašą</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f046dd6d217ca82d72759c6a8aafa37e">
+        <source>Why these and not others</source>
+        <target>Kodėl šios, o ne kitos</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="99db5f1559d0718525c3cba06ccca79d">
+        <source>You have changes that are not saved. Recomputing does not save them, so they will be lost. Continue?</source>
+        <target>Turite neišsaugotų pakeitimų. Perskaičiavimas jų neišsaugo, todėl jie bus prarasti. Tęsti?</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d82a1813c0f1d3b244f3f40185f74a5b">
+        <source>Your decision</source>
+        <target>Jūsų sprendimas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f46bb4024eb0dd7a72574cefd92fdd88">
+        <source>no. Every product has the same value</source>
+        <target>ne. Visos prekės turi tą pačią reikšmę</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5df73bc2cce2a5986cf83dc541266550">
+        <source>no. Filled in too rarely, most cards would show a blank row</source>
+        <target>ne. Užpildyta per retai, daugumoje kortelių būtų tuščia eilutė</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3c31ae1bf06e0880006384f311b95ab4">
+        <source>no. Other features come first</source>
+        <target>ne. Pirmenybė teikiama kitoms savybėms</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dd5ce27290acc66db6d595070f797b91">
+        <source>no. You left it out</source>
+        <target>ne. Jūs ją praleidote</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="853e0b6934a0808c20231177c795df2d">
+        <source>Invalid security token, please try again.</source>
+        <target>Netinkamas saugos raktas, bandykite dar kartą.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.everywhere.leave">
+        <source>Leave out in all categories</source>
+        <target>Praleisti visose kategorijose</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.everywhere.left">
+        <source>Left out in all categories</source>
+        <target>Praleista visose kategorijose</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.01">
+        <source>Filters on product lists</source>
+        <target>Filtrai prekių sąrašuose</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.02">
+        <source>The features from the ranking of all categories become filters in one filter template, used in every category. A category shows only the filters its products have.</source>
+        <target>Visų kategorijų reitingo savybės tampa filtrais viename filtrų šablone, naudojamame kiekvienoje kategorijoje. Kategorija rodo tik tuos filtrus, kuriuos turi jos prekės.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.03">
+        <source>The Faceted search module (ps_facetedsearch) is not installed or is turned off, so there are no filters to set.</source>
+        <target>Modulis „Faceted search“ (ps_facetedsearch) neįdiegtas arba išjungtas, todėl nėra filtrų, kuriuos būtų galima nustatyti.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.04">
+        <source>After "Recompute all categories"</source>
+        <target>Po „Perskaičiuoti visas kategorijas“</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.05">
+        <source>Set the filters from the ranking</source>
+        <target>Nustatyti filtrus pagal reitingą</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.06">
+        <source>Recomputing all categories then also updates the filter template. Recomputing one category does not: the button below does it.</source>
+        <target>Perskaičiuojant visas kategorijas atnaujinamas ir filtrų šablonas. Perskaičiuojant vieną kategoriją – ne: tam skirtas toliau esantis mygtukas.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.07">
+        <source>Filter template</source>
+        <target>Filtrų šablonas</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.08">
+        <source>Choose a template</source>
+        <target>Pasirinkite šabloną</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.09">
+        <source>%count% categories</source>
+        <target>Kategorijos (%count%)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.10">
+        <source>The module replaces only the features in this template and sets it for all categories. Other filters (subcategories, brand, price, availability) stay as you set them, before the features.</source>
+        <target>Modulis pakeičia tik šio šablono savybes ir priskiria jį visoms kategorijoms. Kiti filtrai (subkategorijos, prekės ženklas, kaina, prieinamumas) lieka tokie, kokius nustatėte, prieš savybes.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.11">
+        <source>The ranking changed after the filters were last updated. Update the filters to bring them in line.</source>
+        <target>Reitingas pasikeitė po paskutinio filtrų atnaujinimo. Atnaujinkite filtrus, kad jie atitiktų reitingą.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.12">
+        <source>Filters from the ranking: %count% of %all% features in the shop</source>
+        <target>Filtrai pagal reitingą: %count% iš %all% parduotuvės savybių</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.13">
+        <source>No ranking yet. Use "Recompute all categories".</source>
+        <target>Reitingo dar nėra. Naudokite „Perskaičiuoti visas kategorijas“.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.14">
+        <source>Categories</source>
+        <target>Kategorijos</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.15">
+        <source>Values</source>
+        <target>Reikšmės</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.16">
+        <source>Filters last updated: %when%.</source>
+        <target>Filtrai paskutinį kartą atnaujinti: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.17">
+        <source>The module has not set the filters yet.</source>
+        <target>Modulis dar nenustatė filtrų.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.18">
+        <source>Restore the filter template from before the last update (%when%)?</source>
+        <target>Atkurti filtrų šabloną, buvusį prieš paskutinį atnaujinimą (%when%)?</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.19">
+        <source>Restore the previous template</source>
+        <target>Atkurti ankstesnį šabloną</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.20">
+        <source>You have changes that are not saved. The filters will use the saved settings. Continue?</source>
+        <target>Turite neišsaugotų pakeitimų. Filtrai naudos išsaugotus nustatymus. Tęsti?</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.21">
+        <source>Update the filters</source>
+        <target>Atnaujinti filtrus</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.22">
+        <source>Choose the filter template first and save.</source>
+        <target>Pirmiausia pasirinkite filtrų šabloną ir išsaugokite.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.23">
+        <source>The previous filter template is back.</source>
+        <target>Ankstesnis filtrų šablonas atkurtas.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.24">
+        <source>There is no previous version of the filter template to restore.</source>
+        <target>Nėra ankstesnės filtrų šablono versijos, kurią būtų galima atkurti.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.25">
+        <source>Filters updated: %count% features in the filter template.</source>
+        <target>Filtrai atnaujinti: savybių filtrų šablone – %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

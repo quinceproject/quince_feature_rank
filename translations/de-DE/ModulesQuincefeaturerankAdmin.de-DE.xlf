@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesQuincefeaturerankAdmin" source-language="en-US" target-language="de-DE" datatype="plaintext">
+    <body>
+      <trans-unit id="bbdff8b46fae1ba9811a82f31bf169ff">
+        <source>%count% different</source>
+        <target>verschiedene (%count%)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="04b35a8f6f0ec2b3ca5c77ab5b6560bd">
+        <source>%n%. place</source>
+        <target>%n%. Platz</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c0e497b7c8761a8da6a6c81357f3d862">
+        <source>A changed product marks its categories for recomputing, and the ranking is worked out again the first time someone opens a product from such a category. Leave this off while you are importing: the ranking then waits for you to press the button.</source>
+        <target>Ein geändertes Produkt markiert seine Kategorien zur Neuberechnung, und das Ranking wird neu ermittelt, wenn jemand zum ersten Mal ein Produkt aus einer solchen Kategorie öffnet. Lassen Sie dies während eines Imports ausgeschaltet: Das Ranking wartet dann, bis Sie auf die Schaltfläche klicken.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="cd29482f255b07406a4cabd6bf1ad9ad">
+        <source>A feature filled in for fewer products than this is left out. On the rest of the cards it would be an empty row. Lower it while you are still filling the catalogue in.</source>
+        <target>Eine Eigenschaft, die bei weniger Produkten ausgefüllt ist, wird weggelassen. Auf den übrigen Produktseiten wäre sie eine leere Zeile. Senken Sie den Wert, solange Sie den Katalog noch befüllen.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="4dfad3632a3ce48cd5d243bb0eb96a05">
+        <source>A feature that has the same value for every product in the category says nothing about this one. Turn this off if your shop wants it on the card anyway.</source>
+        <target>Eine Eigenschaft, die bei allen Produkten der Kategorie denselben Wert hat, sagt nichts über dieses Produkt aus. Schalten Sie dies aus, wenn Ihr Shop sie trotzdem auf der Produktseite haben möchte.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d6061babd2c128c22bbe0b26d26d5d7b">
+        <source>After catalogue changes</source>
+        <target>Nach Katalogänderungen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="39e61ac00229d6b518782f09b5ffc2f9">
+        <source>Always show</source>
+        <target>Immer anzeigen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b9431a07f95b167ff068ea6ae2b90129">
+        <source>Always shown</source>
+        <target>Immer angezeigt</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="131833e62a3a9cc4da6f5529d64d2c75">
+        <source>Category to inspect</source>
+        <target>Zu prüfende Kategorie</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="21021ea0e52be8e9c599f4dff41e5be0">
+        <source>Feature</source>
+        <target>Eigenschaft</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="b238f1e4afdb34cfe98331d6dd167bd4">
+        <source>Feature ranking</source>
+        <target>Eigenschafts-Ranking</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="833cf2e8a924a9af40c55fc8302bbe64">
+        <source>Features with one value</source>
+        <target>Eigenschaften mit nur einem Wert</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dd5118aae6958fc5cfaf47b7e5097eef">
+        <source>Filled in for at least (%)</source>
+        <target>Ausgefüllt bei mindestens (%)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d1100485f5707c6a8603256880ea36a1">
+        <source>Last computed: %when%.</source>
+        <target>Zuletzt berechnet: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="71b0b20effb2fb435f9c7afefebe1921">
+        <source>Leave out</source>
+        <target>Weglassen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="92b0dcd4e36b6b37ee300f231c812418">
+        <source>Leave them out</source>
+        <target>Weglassen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="fc1b6112892396116bdadabf3380288d">
+        <source>Left out</source>
+        <target>Weggelassen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="715f88aec497555f97bacebbabba10f2">
+        <source>No features would be shown for this product.</source>
+        <target>Für dieses Produkt würden keine Eigenschaften angezeigt.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="046f2a265111811b0f471757f92a117f">
+        <source>No products with features in this category.</source>
+        <target>In dieser Kategorie gibt es keine Produkte mit Eigenschaften.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="02122957e69d777590183b815bd955fb">
+        <source>Nothing computed yet. Use "Recompute all categories".</source>
+        <target>Noch nichts berechnet. Verwenden Sie „Alle Kategorien neu berechnen“.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="832716f8b7047d7de4f6c4f4735a704d">
+        <source>On the product page</source>
+        <target>Auf der Produktseite</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="9291c9d717163340aa1f3dacce329ba7">
+        <source>Picks the product features worth showing on the product page, based on how they are spread across the category being browsed.</source>
+        <target>Wählt die Produkteigenschaften aus, die sich auf der Produktseite zu zeigen lohnen, basierend darauf, wie sie sich in der aufgerufenen Kategorie verteilen.</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="068f80c7519d0528fb08e82137a72131">
+        <source>Products</source>
+        <target>Produkte</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="1cddcaa2e5ab2544da9adf4694de76ee">
+        <source>Quince Feature Rank</source>
+        <target>Quince Feature Rank</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="df3fe393f216aa9bcdc3235947a6f1d9">
+        <source>Ranking recomputed for %count% categories.</source>
+        <target>Ranking neu berechnet, Kategorien: %count%.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="642d793a926df76dbb38d0f7d0df2d37">
+        <source>Recompute all categories</source>
+        <target>Alle Kategorien neu berechnen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3e97cd1759a34efb91042c6293432a64">
+        <source>Recompute on its own</source>
+        <target>Automatisch neu berechnen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Speichern</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bcbdf90f3da76214e7e828fb2d93efd2">
+        <source>Saved. Conditions changed, so the ranking was recomputed for %count% categories.</source>
+        <target>Gespeichert. Die Bedingungen haben sich geändert, daher wurde das Ranking neu berechnet, Kategorien: %count%.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="3428965006dfce0aa756315892a26c55">
+        <source>Saved. Ranking recomputed for this category.</source>
+        <target>Gespeichert. Ranking für diese Kategorie neu berechnet.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="fc6e6dad82ea2c91231422f41b1c70a2">
+        <source>Saves the conditions and the decisions from the table, then refreshes the ranking of the category you are looking at.</source>
+        <target>Speichert die Bedingungen und die Entscheidungen aus der Tabelle und aktualisiert dann das Ranking der angezeigten Kategorie.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="bd74c89270554697c647736b3382024d">
+        <source>This is what a customer sees</source>
+        <target>Das sieht der Kunde</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="76a6ab12f9fb444fb6a5fe1696f78bee">
+        <source>Two conditions checked in every category. Changing them recomputes the ranking for the whole shop.</source>
+        <target>Zwei Bedingungen, die in jeder Kategorie geprüft werden. Wenn Sie sie ändern, wird das Ranking für den gesamten Shop neu berechnet.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="c8b9b5d5c407ed636f9879f89ecabecc">
+        <source>Under the short description the product page shows a few features. Here you see which ones the shop picked for a category, and why it skipped the rest.</source>
+        <target>Unter der Kurzbeschreibung zeigt die Produktseite einige Eigenschaften. Hier sehen Sie, welche der Shop für eine Kategorie ausgewählt hat und warum er die übrigen übersprungen hat.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eabcc4b77145a4a58a6a13c1a4330e37">
+        <source>Uninstalling removes the computed ranking. Key features will fall back to catalogue order.</source>
+        <target>Bei der Deinstallation wird das berechnete Ranking entfernt. Die wichtigsten Eigenschaften folgen dann wieder der Reihenfolge im Katalog.</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
+      <trans-unit id="cc85642f35c7cdffadd129a48dd40ab0">
+        <source>Values in this category</source>
+        <target>Werte in dieser Kategorie</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="781d1551e9f4a28a02261ad68d675188">
+        <source>What is in the category</source>
+        <target>Was in der Kategorie ist</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="eda3cb52f5a3333038cdc36f2fe63add">
+        <source>When a feature makes the list</source>
+        <target>Wann eine Eigenschaft in die Liste kommt</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f046dd6d217ca82d72759c6a8aafa37e">
+        <source>Why these and not others</source>
+        <target>Warum diese und keine anderen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="99db5f1559d0718525c3cba06ccca79d">
+        <source>You have changes that are not saved. Recomputing does not save them, so they will be lost. Continue?</source>
+        <target>Sie haben ungespeicherte Änderungen. Die Neuberechnung speichert sie nicht, sie gehen daher verloren. Fortfahren?</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="d82a1813c0f1d3b244f3f40185f74a5b">
+        <source>Your decision</source>
+        <target>Ihre Entscheidung</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="f46bb4024eb0dd7a72574cefd92fdd88">
+        <source>no. Every product has the same value</source>
+        <target>nein. Jedes Produkt hat denselben Wert</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="5df73bc2cce2a5986cf83dc541266550">
+        <source>no. Filled in too rarely, most cards would show a blank row</source>
+        <target>nein. Zu selten ausgefüllt, die meisten Produktseiten würden eine leere Zeile zeigen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="3c31ae1bf06e0880006384f311b95ab4">
+        <source>no. Other features come first</source>
+        <target>nein. Andere Eigenschaften stehen weiter vorne</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="dd5ce27290acc66db6d595070f797b91">
+        <source>no. You left it out</source>
+        <target>nein. Von Ihnen weggelassen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="853e0b6934a0808c20231177c795df2d">
+        <source>Invalid security token, please try again.</source>
+        <target>Ungültiges Sicherheitstoken, bitte versuchen Sie es erneut.</target>
+        <note>src/Controller/Admin/SettingsController.php</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.everywhere.leave">
+        <source>Leave out in all categories</source>
+        <target>In allen Kategorien weglassen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.everywhere.left">
+        <source>Left out in all categories</source>
+        <target>In allen Kategorien weggelassen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.01">
+        <source>Filters on product lists</source>
+        <target>Filter in Produktlisten</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.02">
+        <source>The features from the ranking of all categories become filters in one filter template, used in every category. A category shows only the filters its products have.</source>
+        <target>Die Eigenschaften aus dem Ranking aller Kategorien werden zu Filtern in einer Filtervorlage, die in jeder Kategorie verwendet wird. Eine Kategorie zeigt nur die Filter, die ihre Produkte haben.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.03">
+        <source>The Faceted search module (ps_facetedsearch) is not installed or is turned off, so there are no filters to set.</source>
+        <target>Das Modul Facettensuche (ps_facetedsearch) ist nicht installiert oder ausgeschaltet, daher gibt es keine Filter einzustellen.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.04">
+        <source>After "Recompute all categories"</source>
+        <target>Nach „Alle Kategorien neu berechnen“</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.05">
+        <source>Set the filters from the ranking</source>
+        <target>Filter aus dem Ranking festlegen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.06">
+        <source>Recomputing all categories then also updates the filter template. Recomputing one category does not: the button below does it.</source>
+        <target>Die Neuberechnung aller Kategorien aktualisiert dann auch die Filtervorlage. Die Neuberechnung einer einzelnen Kategorie tut das nicht: Dafür ist die Schaltfläche unten da.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.07">
+        <source>Filter template</source>
+        <target>Filtervorlage</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.08">
+        <source>Choose a template</source>
+        <target>Vorlage auswählen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.09">
+        <source>%count% categories</source>
+        <target>Kategorien (%count%)</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.10">
+        <source>The module replaces only the features in this template and sets it for all categories. Other filters (subcategories, brand, price, availability) stay as you set them, before the features.</source>
+        <target>Das Modul ersetzt in dieser Vorlage nur die Eigenschaften und weist sie allen Kategorien zu. Andere Filter (Unterkategorien, Marke, Preis, Verfügbarkeit) bleiben so, wie Sie sie eingestellt haben, vor den Eigenschaften.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.11">
+        <source>The ranking changed after the filters were last updated. Update the filters to bring them in line.</source>
+        <target>Das Ranking hat sich seit der letzten Aktualisierung der Filter geändert. Aktualisieren Sie die Filter, damit sie übereinstimmen.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.12">
+        <source>Filters from the ranking: %count% of %all% features in the shop</source>
+        <target>Filter aus dem Ranking: %count% von %all% Eigenschaften im Shop</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.13">
+        <source>No ranking yet. Use "Recompute all categories".</source>
+        <target>Noch kein Ranking. Verwenden Sie „Alle Kategorien neu berechnen“.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.14">
+        <source>Categories</source>
+        <target>Kategorien</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.15">
+        <source>Values</source>
+        <target>Werte</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.16">
+        <source>Filters last updated: %when%.</source>
+        <target>Filter zuletzt aktualisiert: %when%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.17">
+        <source>The module has not set the filters yet.</source>
+        <target>Das Modul hat die Filter noch nicht festgelegt.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.18">
+        <source>Restore the filter template from before the last update (%when%)?</source>
+        <target>Die Filtervorlage vom Stand vor der letzten Aktualisierung (%when%) wiederherstellen?</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.19">
+        <source>Restore the previous template</source>
+        <target>Vorherige Vorlage wiederherstellen</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.20">
+        <source>You have changes that are not saved. The filters will use the saved settings. Continue?</source>
+        <target>Sie haben ungespeicherte Änderungen. Die Filter verwenden die gespeicherten Einstellungen. Fortfahren?</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.21">
+        <source>Update the filters</source>
+        <target>Filter aktualisieren</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.22">
+        <source>Choose the filter template first and save.</source>
+        <target>Wählen Sie zuerst die Filtervorlage aus und speichern Sie.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.23">
+        <source>The previous filter template is back.</source>
+        <target>Die vorherige Filtervorlage ist wiederhergestellt.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.24">
+        <source>There is no previous version of the filter template to restore.</source>
+        <target>Es gibt keine vorherige Version der Filtervorlage zum Wiederherstellen.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+      <trans-unit id="quince.frank.facets.25">
+        <source>Filters updated: %count% features in the filter template.</source>
+        <target>Filter aktualisiert: Eigenschaften in der Filtervorlage: %count%.</target>
+        <note>views/templates/admin/settings.html.twig</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

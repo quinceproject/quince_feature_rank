@@ -284,7 +284,7 @@
       </trans-unit>
       <trans-unit id="quince.frank.facets.09">
         <source>%count% categories</source>
-        <target>kategorie: %count%</target>
+        <target>kategorie (%count%)</target>
         <note>views/templates/admin/settings.html.twig</note>
       </trans-unit>
       <trans-unit id="quince.frank.facets.10">
