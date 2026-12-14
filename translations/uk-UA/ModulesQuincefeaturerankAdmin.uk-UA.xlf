@@ -52,6 +52,11 @@
         <target>Характеристика</target>
         <note>views/templates/admin/settings.html.twig</note>
       </trans-unit>
+      <trans-unit id="8f6b5acff460926333ce45faafc375a3">
+        <source>Feature rank</source>
+        <target>Рейтинг характеристик</target>
+        <note>quince_feature_rank.php</note>
+      </trans-unit>
       <trans-unit id="b238f1e4afdb34cfe98331d6dd167bd4">
         <source>Feature ranking</source>
         <target>Рейтинг характеристик</target>

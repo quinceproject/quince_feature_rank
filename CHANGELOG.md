@@ -4,6 +4,19 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.2] - 2026-12-14
+
+### Added
+
+- **Latvian and Estonian translations.** The module now ships in Polish and eleven more
+  languages.
+
+### Fixed
+
+- **Admin menu tab names follow the shop languages.** The tab now has a translatable
+  name, and the upgrade re-translates tab names in every installed language.
+- **Screen titles are translated.** The title passed to the panel was plain English text.
+
 ## [0.2.1] - 2026-12-10
 
 ### Added

@@ -69,7 +69,7 @@ class SettingsController extends QuinceController
                 'filtry' => $this->filtry($idShop, $idLang, $podsumowanie['kiedy']),
                 'progi' => $this->ustawienia->all(),
                 'pokrycie' => $this->ustawienia->procent(),
-                'layoutTitle' => 'Feature ranking',
+                'layoutTitle' => $this->trans('Feature ranking', self::DOMENA),
                 'layoutTitleDomain' => self::DOMENA,
                 'quinceRoute' => 'quince_feature_rank_settings',
             ]
